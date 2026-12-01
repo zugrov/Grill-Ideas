@@ -4,6 +4,14 @@ node_modules
 .env*
 !.env.example
 npm-debug.log*
+*.log
+logs
+.cache
+__pycache__
+.turbo
+.vercel
+out
+*.tsbuildinfo
 .DS_Store
 coverage
 README.md
